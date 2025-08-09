@@ -1,0 +1,51 @@
+.home {
+  /* padding: 2rem 0; */
+  width: 100%;
+  box-sizing: border-box;
+}
+
+body{
+  background-color: rgb(45, 45, 45);
+}
+
+.navbar{
+  position: sticky;
+  top: 0;
+}
+
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, 184px);
+  gap: 1.5rem !important;
+  padding: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+
+
+@media (max-width: 400px) {
+  .home {
+    padding-bottom: 1rem ;
+  }
+  
+  .logoTitle{
+    position: relative;
+    top: -6px;
+  }
+
+  .search-form {
+    margin-bottom: 1rem;
+  }
+
+  .movies-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 111px);
+    gap: 0.80rem !important;
+    padding: 1rem;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+}
+
